@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050505" />
+  <meta name="description" content="Innovafix Studio — indie game development. Our first release: HackMyLife." />
+  <title>Innovafix Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#" class="nav-brand">
+      <img src="logo.png" alt="" class="nav-logo" onerror="this.style.display='none'" />
+      <span class="nav-text">INNOVAFIX<span class="dot">_</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#game">Game</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#download" class="nav-cta">Download</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="terminal">
+      <div><span class="prompt">$</span> whoami</div>
+      <div class="out">innovafix_studio</div>
+      <div><span class="prompt">$</span> cat mission.txt</div>
+      <div class="out">"we build things that don't belong on the internet."</div>
+      <div><span class="prompt">$</span> ls projects/</div>
+      <div class="out">HackMyLife/</div>
+      <div><span class="prompt">$</span> <span class="cursor">_</span></div>
+    </div>
+    <h1 class="hero-title">
+      INNOVAFIX<br>
+      <span class="hero-accent">STUDIO</span>
+    </h1>
+    <p class="hero-tagline">An indie game studio. Currently shipping our first release.</p>
+    <div class="hero-cta">
+      <a href="#download" class="btn btn-primary">Download Game</a>
+      <a href="#game" class="btn btn-ghost">See the game</a>
+    </div>
+  </section>
+
+  <!-- FEATURED GAME -->
+  <section id="game" class="section">
+    <span class="label">// FEATURED PROJECT</span>
+    <h2 class="section-title">HackMyLife</h2>
+    <p class="section-desc">
+      A hacker simulation game where every command costs energy, every job raises heat, and the cops are always watching. Type real commands in a terminal. Complete missions. Manage your energy. Avoid the heat. Climb from ROOKIE to LEGEND.
+    </p>
+    <div class="game-meta">
+      <span class="tag">ANDROID</span>
+      <span class="tag">OFFLINE</span>
+      <span class="tag">16 MISSIONS</span>
+      <span class="tag">5 STORY CHAPTERS</span>
+    </div>
+
+    <h3 class="sub-title">// SCREENSHOTS</h3>
+    <div class="carousel-wrap">
+      <div class="carousel" id="carousel">
+        <div class="slide">
+          <img src="screenshots/boot.png" alt="Boot screen" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          <span class="slide-label">BOOT</span>
+        </div>
+        <div class="slide">
+          <img src="screenshots/dashboard.png" alt="Dashboard" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          <span class="slide-label">DASHBOARD</span>
+        </div>
+        <div class="slide">
+          <img src="screenshots/matrix.png" alt="Authentication" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          <span class="slide-label">AUTHENTICATE</span>
+        </div>
+        <div class="slide">
+          <img src="screenshots/mission.png" alt="Mission in progress" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          <span class="slide-label">LIVE MISSION</span>
+        </div>
+        <div class="slide">
+          <img src="screenshots/complete.png" alt="Mission complete" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          <span class="slide-label">COMPLETE</span>
+        </div>
+        <div class="slide">
+          <img src="screenshots/market.png" alt="Black Market" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          <span class="slide-label">BLACK MARKET</span>
+        </div>
+      </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+    </div>
+
+    <h3 class="sub-title">// FEATURES</h3>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">⌨</div>
+        <h4>Real Terminal</h4>
+        <p>Type actual commands. Search, scan, connect, exploit. Not tap buttons.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <h4>Energy & Heat</h4>
+        <p>Every command drains energy. Every mission raises heat. Hit 100 and you're busted.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">💾</div>
+        <h4>16 Missions</h4>
+        <p>Four difficulty tiers. Plus 5 story chapters with a real narrative arc.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">▣</div>
+        <h4>Black Market</h4>
+        <p>Permanent upgrades. VPN cuts heat. Safe House doubles cooldown. Buy once, use forever.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📴</div>
+        <h4>Works Offline</h4>
+        <p>No servers, no tracking, no login. Everything saves on your device.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🏆</div>
+        <h4>Rank Up</h4>
+        <p>Six ranked tiers. Ten achievements. Daily challenges that rotate at midnight.</p>
+      </div>
+    </div>
+
+    <!-- DOWNLOAD -->
+    <div id="download" class="download-box">
+      <div class="download-info">
+        <div class="download-meta">
+          <span class="tag">VERSION 1.0.0</span>
+          <span class="tag">ANDROID APK</span>
+          <span class="tag">~10 MB</span>
+        </div>
+        <h3>HackMyLife.apk</h3>
+        <p>Install directly on your phone. Also playable in the browser.</p>
+      </div>
+      <div class="download-actions">
+        <a class="btn btn-primary btn-large"
+           href="https://github.com/eduwe556/hackmylife/releases/latest/download/HackMyLife.apk"
+           download>
+          Download APK
+        </a>
+        <a class="btn btn-ghost"
+           href="https://eduwe556.github.io/hackmylife/"
+           target="_blank" rel="noopener">
+          Play in Browser
+        </a>
+      </div>
+      <p class="download-note">
+        <strong>Install note:</strong> Android will warn about "unknown sources" on first install. Tap <em>Settings</em> → allow → install again. This is normal for apps outside the Play Store.
+      </p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="section">
+    <span class="label">// NEWS</span>
+    <h2 class="section-title">Latest Updates</h2>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date">2025.12.01</div>
+        <div class="news-body">
+          <h3>HackMyLife v1.0.0 Released</h3>
+          <p>First public release. 16 missions across 4 tiers, 5 story chapters, terminal-based gameplay, full Black Market system, installable Android APK. Works offline.</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2025.11.28</div>
+        <div class="news-body">
+          <h3>Studio Launch</h3>
+          <p>Innovafix Studio is live. Our first project — HackMyLife — enters final development ahead of public release.</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2025.11.15</div>
+        <div class="news-body">
+          <h3>First Prototype Built</h3>
+          <p>Terminal engine working. First 3 missions playable. What started as a weekend project is now something real.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="section">
+    <span class="label">// REVIEWS</span>
+    <h2 class="section-title">What Players Say</h2>
+    <div class="rating-summary" id="rating-summary"></div>
+    <div class="reviews-list" id="reviews-list"></div>
+
+    <div class="review-form-wrap">
+      <h3 class="sub-title">// LEAVE A REVIEW</h3>
+      <form id="review-form" class="review-form">
+        <input type="text" name="name" placeholder="Your name" required maxlength="30" autocomplete="off" />
+        <div class="stars" id="stars" role="radiogroup" aria-label="Rating">
+          <span data-value="1" role="radio" aria-label="1 star">★</span>
+          <span data-value="2" role="radio" aria-label="2 stars">★</span>
+          <span data-value="3" role="radio" aria-label="3 stars">★</span>
+          <span data-value="4" role="radio" aria-label="4 stars">★</span>
+          <span data-value="5" role="radio" aria-label="5 stars">★</span>
+        </div>
+        <textarea name="text" placeholder="What did you think?" required maxlength="300" rows="3"></textarea>
+        <button type="submit" class="btn btn-primary">Post Review</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <span class="label">// ABOUT</span>
+    <h2 class="section-title">The Studio</h2>
+    <div class="about-grid">
+      <div class="about-photo">
+        <img src="about.jpg" alt="Founder" onerror="this.parentElement.classList.add('no-photo')" />
+      </div>
+      <div class="about-text">
+        <p>Innovafix Studio is a small independent game studio. We build focused experiences — games that respect your time, run fast, and actually end.</p>
+        <p>No microtransactions. No trackers. No servers you have to log into. Just the game.</p>
+        <div class="stats">
+          <div class="stat"><strong>1</strong><span>Game shipped</span></div>
+          <div class="stat"><strong>0</strong><span>Servers</span></div>
+          <div class="stat"><strong>0</strong><span>Trackers</span></div>
+          <div class="stat"><strong>∞</strong><span>Offline hours</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <span class="label">// CONTACT</span>
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-desc">Feedback, bugs, collabs, or just to say hi.</p>
+    <div class="contact-grid">
+      <a href="mailto:hello@innovafix.studio" class="contact-card">
+        <div class="contact-icon">✉</div>
+        <div class="contact-label">EMAIL</div>
+        <div class="contact-value">hello@innovafix.studio</div>
+      </a>
+      <a href="https://github.com/eduwe556" target="_blank" rel="noopener" class="contact-card">
+        <div class="contact-icon">◆</div>
+        <div class="contact-label">GITHUB</div>
+        <div class="contact-value">@eduwe556</div>
+      </a>
+      <a href="https://github.com/eduwe556/hackmylife/issues" target="_blank" rel="noopener" class="contact-card">
+        <div class="contact-icon">⚑</div>
+        <div class="contact-label">REPORT A BUG</div>
+        <div class="contact-value">Open an issue</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">INNOVAFIX<span class="dot">_</span></div>
+        <p class="footer-tag">We build things that don't belong on the internet.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/eduwe556" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/eduwe556/hackmylife" target="_blank" rel="noopener">Source</a>
+        <a href="#download">Download</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Innovafix Studio. A Taliat Ibrahim Production.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
