@@ -16,7 +16,32 @@
       <img src="logo.png" alt="" class="nav-logo" onerror="this.style.display='none'" />
       <span class="nav-text">INNOVAFIX STUDIO<span class="dot">_</span></span>
     </a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+    <div style="display:flex; align-items:center; gap:12px; margin-left:auto;">
+
+  <!-- THEME TOGGLE -->
+  <button id="theme-toggle" aria-label="Switch to light mode"
+    style="
+      width:42px;
+      height:42px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid rgba(0,255,120,0.25);
+      border-radius:50%;
+      background:rgba(0,255,120,0.07);
+      color:#00ff88;
+      font-size:20px;
+      cursor:pointer;
+      transition:all 0.3s ease;
+      outline:none;
+    ">
+    ☀
+  </button>
+
+  <!-- MOBILE MENU -->
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+
+</div>
     <ul class="nav-menu" id="nav-menu">
       <li><a href="#game">Game</a></li>
       <li><a href="#video">Demo</a></li>
