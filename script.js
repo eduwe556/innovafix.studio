@@ -1,9 +1,5 @@
 /* ============================================================
    Innovafix Studio — Interactivity
-   - Mobile nav toggle
-   - Play Store carousel dots
-   - Reviews with localStorage + dummy avatars
-   - Star rating input
    ============================================================ */
 
 /* ---------- NAV ---------- */
@@ -91,7 +87,6 @@ function renderReviews() {
 
   const reviews = loadReviews().sort((a, b) => new Date(b.date) - new Date(a.date));
 
-  // Rating summary
   if (!reviews.length) {
     summary.innerHTML = `
       <div class="avg">—</div>
@@ -110,7 +105,6 @@ function renderReviews() {
       </div>`;
   }
 
-  // Review list
   list.innerHTML = "";
   if (!reviews.length) {
     list.innerHTML = `
@@ -139,7 +133,6 @@ function renderReviews() {
   });
 }
 
-/* ---------- STAR INPUT ---------- */
 let selectedRating = 0;
 const starsWrap = document.getElementById("stars");
 if (starsWrap) {
@@ -165,7 +158,6 @@ if (starsWrap) {
   });
 }
 
-/* ---------- REVIEW FORM ---------- */
 const reviewForm = document.getElementById("review-form");
 if (reviewForm) {
   reviewForm.addEventListener("submit", (e) => {
@@ -189,10 +181,8 @@ if (reviewForm) {
     selectedRating = 0;
     starsWrap.querySelectorAll("span").forEach((s) => s.classList.remove("active"));
     renderReviews();
-    // Scroll to top of reviews so they see their post
     document.getElementById("reviews").scrollIntoView({ behavior: "smooth" });
   });
 }
 
-/* ---------- INIT ---------- */
 renderReviews();
