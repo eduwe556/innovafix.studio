@@ -12,6 +12,43 @@ if (navToggle) {
   });
 }
 
+// ===================================
+// INNOVAFIX STUDIO THEME SWITCHER
+// ===================================
+
+const themeToggle = document.getElementById("theme-toggle");
+
+// Dark mode is the default
+let currentTheme = localStorage.getItem("innovafix-theme") || "dark";
+
+function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+
+    if (theme === "light") {
+        themeToggle.innerHTML = "☾";
+        themeToggle.style.color = "#222";
+        themeToggle.style.background = "rgba(0,0,0,0.06)";
+        themeToggle.style.borderColor = "rgba(0,0,0,0.15)";
+        themeToggle.setAttribute("aria-label", "Switch to dark mode");
+    } else {
+        themeToggle.innerHTML = "☀";
+        themeToggle.style.color = "#00ff88";
+        themeToggle.style.background = "rgba(0,255,120,0.07)";
+        themeToggle.style.borderColor = "rgba(0,255,120,0.25)";
+        themeToggle.setAttribute("aria-label", "Switch to light mode");
+    }
+
+    localStorage.setItem("innovafix-theme", theme);
+}
+
+// Apply saved theme on page load
+applyTheme(currentTheme);
+
+// Toggle theme
+themeToggle.addEventListener("click", () => {
+    currentTheme = currentTheme === "dark" ? "light" : "dark";
+    applyTheme(currentTheme);
+});
 /* ---------- CAROUSEL DOTS ---------- */
 (function initCarousel() {
   const carousel = document.getElementById("carousel");
