@@ -493,3 +493,10 @@ button{font-family:inherit;cursor:pointer}
   color:var(--muted);font-size:.7rem;
   text-align:center;letter-spacing:.05em;
 }
+.video-caption {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+  }
